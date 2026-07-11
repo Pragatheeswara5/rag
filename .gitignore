@@ -1,0 +1,7 @@
+.venv
+re-ranking/config.py
+re-ranking/chroma_db
+text-rag/config.py
+text-rag/chroma_db
+pdf-rag/config.py
+pdf-rag/chroma_db

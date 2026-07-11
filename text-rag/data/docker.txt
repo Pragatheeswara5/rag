@@ -1,0 +1,29 @@
+Docker is an OS‑level virtualization (or containerization) platform, which allows applications to share the host OS kernel instead of running a separate guest OS like in traditional virtualization. This design makes Docker containers lightweight, fast, and portable, while keeping them isolated from one another.
+
+Docker Architecture and Working
+Docker makes use of a client-server architecture.
+
+The Docker client talks with the docker daemon which helps in building, running, and distributing the docker containers.
+The Docker client runs with the daemon on the same system or we can connect the Docker client with the Docker daemon remotely.
+With the help of REST API over a UNIX socket or a network, the docker client and daemon interact with each other.
+
+The Docker Client (CLI): The primary way users interact with Docker. When you type docker run, the client sends this command to the daemon via a REST API.
+The Docker Daemon (dockerd): The background service (server) that manages Docker objects such as images, containers, networks, and volumes.
+Docker Registry (Docker Hub): A storage system for Docker images. Docker Hub is the largest public registry, allowing developers to share and pull pre-configured images (like Ubuntu, MySQL, or Nginx).
+Components of Docker
+The following are the some of the key components of Docker:
+
+Docker Engine: Docker Engine has a core part docker daemon , that handles the creation and management of containers.
+Dockerfile: It is a file that describes the steps to create an image quickly.
+Docker Image: Docker Image is a read only template that is used for creating containers, containing the application code and dependencies.
+Docker Hub: It is a cloud based repository that is used for finding and sharing the container images.
+Docker Registry: It is a storage distribution system for docker images, where you can store the images in both public and private modes.
+
+What is Docker Hub?
+Docker Hub is a repository service and it is a cloud based service where people push their Docker Container Images and also pull the Docker Container Images from the Docker Hub anytime or anywhere via the internet.
+
+Repository Service: Serves as a global storage hub where users can push (upload) or pull (download) container images from anywhere via the internet.
+Image Management: Offers the flexibility to host images in public registries (accessible to everyone) or private registries (restricted to specific users or teams).
+Collaboration: Simplifies the DevOps workflow by allowing teams to find, reuse, and share standardized environments.
+Accessibility: An open-source, freely available tool compatible with all major operating systems.
+Resource Library: Hosts millions of "Official Images" for popular software like Nginx, Python, and Ubuntu, ensuring a verified starting point for projects.
